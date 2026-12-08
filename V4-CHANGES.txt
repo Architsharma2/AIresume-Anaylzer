@@ -1,0 +1,16 @@
+AI RESUME STUDIO V4 — CHANGES
+
+1. Multicolour animated atmosphere: cyan, violet, teal and blue gradients.
+2. Page-entry fade/slide animation after Streamlit reruns.
+3. More responsive liquid-glass button hover, highlight and glow.
+4. New Writing Review page:
+   - common generic resume phrase review
+   - repeated-word review
+   - concrete action/evidence sentence count
+   - evidence-based project bullet draft from user-entered facts
+5. No AI-authorship score is provided. AI-writing detectors are not reliable proof of authorship.
+   This feature improves resume specificity and truthful personal voice; it does not promise detector evasion.
+
+TESTING
+- Python syntax compilation passed for all 7 Python files.
+- Full Streamlit browser/runtime test has not been performed in this environment.

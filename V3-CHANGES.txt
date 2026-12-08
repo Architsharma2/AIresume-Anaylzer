@@ -1,0 +1,14 @@
+AI Resume Studio V3 - Liquid Glass Experience
+
+Changes:
+- Added a Dashboard navigation page with session-level analysis metrics and recent history.
+- Enhanced liquid-glass styling, ambient lighting, button reflections, hover states and focus states.
+- Improved glass treatment for upload area, sidebar, cards and tabs.
+- Removed unmatched HTML div wrappers around Streamlit widgets that created empty horizontal bars.
+- Preserved existing Analyze Resume, Make Resume and About functionality.
+
+Run from this folder:
+  python -m pip install -r requirements.txt
+  python -m streamlit run app.py
+
+Note: Analysis history is stored in Streamlit session state and is temporary. It is not persisted to a database.
